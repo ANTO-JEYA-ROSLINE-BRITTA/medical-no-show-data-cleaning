@@ -1,0 +1,20 @@
+
+==================================
+DATA CLEANING SUMMARY
+==================================
+
+Dataset:
+Medical Appointment No Shows
+
+Tasks Performed:
+----------------
+1. Removed duplicates
+2. Converted date columns
+3. Standardized text values
+4. Removed invalid ages
+5. Created waiting_days feature
+
+Final Shape:
+(71959, 15)
+
+Project completed successfully!
